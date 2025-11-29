@@ -1,0 +1,1 @@
+import React from 'react';export default function Nav(){return (<nav style={{background:'#fff',padding:12,borderRadius:12,display:'flex',justifyContent:'space-between',alignItems:'center'}}><div style={{fontWeight:700}}>Syngas Ammonia Portal</div></nav>);}

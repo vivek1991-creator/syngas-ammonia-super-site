@@ -1,0 +1,1 @@
+import React from 'react';import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';import Nav from './components/Nav';import Home from './pages/Home';export default function App(){return (<Router><div style={{minHeight:'100vh',padding:20}}><Nav /><main style={{marginTop:16}}><Routes><Route path='/' element={<Home/>} /></Routes></main></div></Router>);}

@@ -1,0 +1,1 @@
+import React from 'react';export default function Home(){return (<div><h1>Syngas Ammonia Portal - Clean Super Build</h1><p>Replace with full pages.</p></div>);}
